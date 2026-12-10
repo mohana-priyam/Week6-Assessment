@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated Python cache and local databases
+__pycache__/
+*.pyc
+Task3_HITL_Safety_Guards/outputs/hitl.db
