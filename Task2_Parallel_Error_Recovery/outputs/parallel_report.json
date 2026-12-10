@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-10T07:55:00.455002+00:00",
-    "sequential_seconds": 3.03,
+    "timestamp": "2026-12-10T08:44:27.706954+00:00",
+    "sequential_seconds": 3.02,
     "parallel_seconds": 1.01,
-    "time_saved_seconds": 2.02,
+    "time_saved_seconds": 2.01,
     "sequential_results": {
         "order": {
             "order_id": "1042",
@@ -17,7 +17,7 @@
             "order_id": "1042",
             "eligible": true
         },
-        "seconds": 3.03
+        "seconds": 3.02
     },
     "parallel_results": {
         "order": {
