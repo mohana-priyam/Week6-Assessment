@@ -1,0 +1,87 @@
+{
+    "timestamp": "2026-12-10T07:55:00.455002+00:00",
+    "sequential_seconds": 3.03,
+    "parallel_seconds": 1.01,
+    "time_saved_seconds": 2.02,
+    "sequential_results": {
+        "order": {
+            "order_id": "1042",
+            "status": "DELIVERED",
+            "amount": 2500
+        },
+        "customer": {
+            "customer_id": "5",
+            "name": "Customer 5"
+        },
+        "policy": {
+            "order_id": "1042",
+            "eligible": true
+        },
+        "seconds": 3.03
+    },
+    "parallel_results": {
+        "order": {
+            "order_id": "1042",
+            "status": "DELIVERED",
+            "amount": 2500
+        },
+        "customer": {
+            "customer_id": "5",
+            "name": "Customer 5"
+        },
+        "policy": {
+            "order_id": "1042",
+            "eligible": true
+        },
+        "seconds": 1.01
+    },
+    "retry_runs": [
+        {
+            "run": 1,
+            "status": "SUCCESS",
+            "attempts": 2,
+            "observations": [
+                {
+                    "error": "timeout",
+                    "attempt": 1
+                },
+                {
+                    "attempt": 2,
+                    "observation": {
+                        "status": "SUCCESS",
+                        "run": 1
+                    }
+                }
+            ]
+        },
+        {
+            "run": 2,
+            "status": "SUCCESS",
+            "attempts": 1,
+            "observations": [
+                {
+                    "attempt": 1,
+                    "observation": {
+                        "status": "SUCCESS",
+                        "run": 2
+                    }
+                }
+            ]
+        },
+        {
+            "run": 3,
+            "status": "SUCCESS",
+            "attempts": 1,
+            "observations": [
+                {
+                    "attempt": 1,
+                    "observation": {
+                        "status": "SUCCESS",
+                        "run": 3
+                    }
+                }
+            ]
+        }
+    ],
+    "all_runs_completed_without_crash": true
+}

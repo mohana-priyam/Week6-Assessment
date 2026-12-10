@@ -1,0 +1,78 @@
+{
+    "task": "Task 4 - Router and Multi-Agent Design",
+    "routing_evaluation": {
+        "total_tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "accuracy": 100.0,
+        "results": [
+            {
+                "request": "I need a refund for my order",
+                "expected": "refund",
+                "predicted": "refund",
+                "status": "PASS"
+            },
+            {
+                "request": "Please return my money",
+                "expected": "refund",
+                "predicted": "refund",
+                "status": "PASS"
+            },
+            {
+                "request": "Can I get a reimbursement?",
+                "expected": "refund",
+                "predicted": "refund",
+                "status": "PASS"
+            },
+            {
+                "request": "What is my order status?",
+                "expected": "order-status",
+                "predicted": "order-status",
+                "status": "PASS"
+            },
+            {
+                "request": "Track my order please",
+                "expected": "order-status",
+                "predicted": "order-status",
+                "status": "PASS"
+            },
+            {
+                "request": "Where is my delivery?",
+                "expected": "order-status",
+                "predicted": "order-status",
+                "status": "PASS"
+            },
+            {
+                "request": "What are your business hours?",
+                "expected": "general-info",
+                "predicted": "general-info",
+                "status": "PASS"
+            },
+            {
+                "request": "Tell me about your company",
+                "expected": "general-info",
+                "predicted": "general-info",
+                "status": "PASS"
+            },
+            {
+                "request": "How can I contact support?",
+                "expected": "general-info",
+                "predicted": "general-info",
+                "status": "PASS"
+            }
+        ]
+    },
+    "orchestrator_result": {
+        "customer_information": "Customer 5 is registered.",
+        "order_information": "Order 1042 is delivered.",
+        "combined_answer": "Customer 5 is registered. Order 1042 is delivered."
+    },
+    "architecture": [
+        "Orchestrator receives and validates requests.",
+        "Router selects the appropriate specialist agent.",
+        "Refund agent handles refund requests.",
+        "Order-status agent handles tracking requests.",
+        "General-info agent handles general enquiries.",
+        "Independent agents execute tasks in parallel."
+    ]
+}
